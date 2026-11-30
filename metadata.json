@@ -1,0 +1,6 @@
+{
+  "name": "Guía de Refuerzo 6° Básico · Geometría y Medición",
+  "description": "Guía interactiva e imprimible de actividades de refuerzo en matemáticas para 6° básico (OA 16, OA 17, OA 18, OA 19 y OA 20): ángulos, triángulos, redes, área y volumen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
